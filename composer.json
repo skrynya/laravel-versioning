@@ -1,0 +1,34 @@
+{
+    "name": "skrynya/laravel-versioning",
+    "description": "Framework-independent version validation and comparison for Semantic Versioning and calendar releases.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Serhii Nekhaienko",
+            "email": "serhii.nekhaienko@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-ctype": "*"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.7.8 || ^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Skrynya\\Laravel\\Versioning\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    }
+}
